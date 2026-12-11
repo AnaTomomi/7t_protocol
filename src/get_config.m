@@ -52,8 +52,6 @@ cfg.scripts_dir = fullfile(cfg.labDir, 'Scripts');
 cfg.sourcedataDir = sprintf('%s/sourcedata', cfg.projectDir); % Raw magnitude, phase, and noRF volumes (pre-NORDIC)
 cfg.BIDSdir = cfg.projectDir; % Main BIDS directory where NORDIC-denoised magnitude goes (what fmriprep sees)
 cfg.nordic_path = sprintf('%s/networks-pm/software/NORDIC_Raw', cfg.labDir); % Path to NORDIC_Raw toolbox
-cfg.sequence_type = 'SE'; % Acquisition type: 'SE' (single-echo) or 'ME' (multi-echo)
-cfg.num_echoes = 1; % Number of echoes: 1 for SE, N for ME
 cfg.has_noRF = 0; % Toggle: 1 if noRF volumes (magnitude + phase) were collected
 cfg.overwrite_nordic = 0; % Toggle: 1 = reprocess and overwrite existing NORDIC outputs, 0 = skip
 cfg.tmp_dir = sprintf('%s/sourcedata/NORDIC/', cfg.projectDir);
